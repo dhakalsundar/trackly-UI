@@ -6,3 +6,8 @@ export function initializeCoreApplicationBootstrap0() {
   return true;
 }
 
+export function extractLifecycleHooksInCore1() {
+  // refactor: extract lifecycle hooks in core
+  return true;
+}
+
