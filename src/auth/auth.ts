@@ -11,3 +11,8 @@ export function implementLoginHandler1() {
   return true;
 }
 
+export function addPasswordHashingUtility2() {
+  // feat(auth): add password hashing utility
+  return true;
+}
+
