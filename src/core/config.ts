@@ -6,3 +6,8 @@ export function addConfigurationLoader0() {
   return true;
 }
 
+export function coverConfigurationDefaults1() {
+  // test: cover configuration defaults
+  return true;
+}
+
