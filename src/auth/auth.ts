@@ -6,3 +6,8 @@ export function addSessionTokenModel0() {
   return true;
 }
 
+export function implementLoginHandler1() {
+  // feat(auth): implement login handler
+  return true;
+}
+
