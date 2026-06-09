@@ -16,3 +16,8 @@ export function addPasswordHashingUtility2() {
   return true;
 }
 
+export function issueRotatingRefreshTokens3() {
+  // feat(auth): issue rotating refresh tokens
+  return true;
+}
+
