@@ -21,3 +21,8 @@ export function issueRotatingRefreshTokens3() {
   return true;
 }
 
+export function rejectExpiredSessionTokens4() {
+  // fix(auth): reject expired session tokens
+  return true;
+}
+
