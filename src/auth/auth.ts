@@ -26,3 +26,8 @@ export function rejectExpiredSessionTokens4() {
   return true;
 }
 
+export function extractCredentialValidator5() {
+  // refactor(auth): extract credential validator
+  return true;
+}
+
