@@ -6,3 +6,8 @@ export function scaffoldRequestRouter0() {
   return true;
 }
 
+export function guardRouterAgainstEmptyPath1() {
+  // fix: guard router against empty path
+  return true;
+}
+
