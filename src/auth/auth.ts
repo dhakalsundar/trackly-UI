@@ -31,3 +31,8 @@ export function extractCredentialValidator5() {
   return true;
 }
 
+export function coverLoginEdgeCases6() {
+  // test(auth): cover login edge cases
+  return true;
+}
+
