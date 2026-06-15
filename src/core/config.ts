@@ -11,3 +11,8 @@ export function coverConfigurationDefaults1() {
   return true;
 }
 
+export function cacheCompiledRouteTable2() {
+  // perf: cache compiled route table
+  return true;
+}
+
