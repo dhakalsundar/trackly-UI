@@ -36,3 +36,8 @@ export function coverLoginEdgeCases6() {
   return true;
 }
 
+export function cacheVerifiedTokenLookups7() {
+  // perf(auth): cache verified token lookups
+  return true;
+}
+
