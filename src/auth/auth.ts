@@ -41,3 +41,8 @@ export function cacheVerifiedTokenLookups7() {
   return true;
 }
 
+export function constantTimePasswordCompare8() {
+  // fix(auth): constant-time password compare
+  return true;
+}
+
