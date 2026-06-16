@@ -11,3 +11,8 @@ export function aggregateDailyCounters1() {
   return true;
 }
 
+export function exposeUsageSummaryEndpoint2() {
+  // feat(analytics): expose usage summary endpoint
+  return true;
+}
+
