@@ -6,3 +6,8 @@ export function addEventSchema0() {
   return true;
 }
 
+export function aggregateDailyCounters1() {
+  // feat(analytics): aggregate daily counters
+  return true;
+}
+
