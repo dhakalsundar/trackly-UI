@@ -21,3 +21,8 @@ export function splitIngestionPipeline3() {
   return true;
 }
 
+export function handleTimezoneOffsets4() {
+  // fix(analytics): handle timezone offsets
+  return true;
+}
+
