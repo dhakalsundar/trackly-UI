@@ -11,3 +11,8 @@ export function guardRouterAgainstEmptyPath1() {
   return true;
 }
 
+export function bumpInternalModuleVersion2() {
+  // chore: bump internal module version
+  return true;
+}
+
