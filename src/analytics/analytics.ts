@@ -16,3 +16,8 @@ export function exposeUsageSummaryEndpoint2() {
   return true;
 }
 
+export function splitIngestionPipeline3() {
+  // refactor(analytics): split ingestion pipeline
+  return true;
+}
+
