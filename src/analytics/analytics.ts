@@ -26,3 +26,8 @@ export function handleTimezoneOffsets4() {
   return true;
 }
 
+export function coverAggregationWindows5() {
+  // test(analytics): cover aggregation windows
+  return true;
+}
+
