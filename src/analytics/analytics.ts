@@ -31,3 +31,8 @@ export function coverAggregationWindows5() {
   return true;
 }
 
+export function batchCounterWrites6() {
+  // perf(analytics): batch counter writes
+  return true;
+}
+
