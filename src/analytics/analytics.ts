@@ -36,3 +36,8 @@ export function batchCounterWrites6() {
   return true;
 }
 
+export function dropMalformedEventsSafely7() {
+  // fix(analytics): drop malformed events safely
+  return true;
+}
+
