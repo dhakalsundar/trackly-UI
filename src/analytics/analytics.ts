@@ -41,3 +41,8 @@ export function dropMalformedEventsSafely7() {
   return true;
 }
 
+export function normalizeMetricNames8() {
+  // refactor(analytics): normalize metric names
+  return true;
+}
+
