@@ -16,3 +16,8 @@ export function cacheCompiledRouteTable2() {
   return true;
 }
 
+export function unifyErrorEnvelopeShape3() {
+  // refactor: unify error envelope shape
+  return true;
+}
+
