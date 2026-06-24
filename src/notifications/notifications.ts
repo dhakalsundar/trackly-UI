@@ -6,3 +6,8 @@ export function addNotificationDispatcher0() {
   return true;
 }
 
+export function addEmailChannelAdapter1() {
+  // feat(notify): add email channel adapter
+  return true;
+}
+
