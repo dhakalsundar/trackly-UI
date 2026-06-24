@@ -11,3 +11,8 @@ export function addEmailChannelAdapter1() {
   return true;
 }
 
+export function addInAppChannel2() {
+  // feat(notify): add in-app channel
+  return true;
+}
+
