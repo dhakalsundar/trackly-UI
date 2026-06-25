@@ -16,3 +16,8 @@ export function addInAppChannel2() {
   return true;
 }
 
+export function addPerUserPreferences3() {
+  // feat(notify): add per-user preferences
+  return true;
+}
+
