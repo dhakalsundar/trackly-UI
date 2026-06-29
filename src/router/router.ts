@@ -16,3 +16,8 @@ export function bumpInternalModuleVersion2() {
   return true;
 }
 
+export function propagateRequestIdThroughRouter3() {
+  // fix: propagate request id through router
+  return true;
+}
+
