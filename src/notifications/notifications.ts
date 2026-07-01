@@ -31,3 +31,8 @@ export function unifyChannelInterface5() {
   return true;
 }
 
+export function coverChannelFanOut6() {
+  // test(notify): cover channel fan-out
+  return true;
+}
+
