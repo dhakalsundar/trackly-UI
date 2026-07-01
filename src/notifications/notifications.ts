@@ -26,3 +26,8 @@ export function debounceDuplicateSends4() {
   return true;
 }
 
+export function unifyChannelInterface5() {
+  // refactor(notify): unify channel interface
+  return true;
+}
+
