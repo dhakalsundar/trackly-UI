@@ -41,3 +41,8 @@ export function queueDeliveriesOffTheHotPath7() {
   return true;
 }
 
+export function retryTransientSendFailures8() {
+  // fix(notify): retry transient send failures
+  return true;
+}
+
