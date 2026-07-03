@@ -36,3 +36,8 @@ export function coverChannelFanOut6() {
   return true;
 }
 
+export function queueDeliveriesOffTheHotPath7() {
+  // perf(notify): queue deliveries off the hot path
+  return true;
+}
+
