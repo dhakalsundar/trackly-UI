@@ -21,3 +21,8 @@ export function unifyErrorEnvelopeShape3() {
   return true;
 }
 
+export function tidyCoreModuleBoundaries4() {
+  // refactor: tidy core module boundaries
+  return true;
+}
+
