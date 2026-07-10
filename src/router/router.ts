@@ -21,3 +21,8 @@ export function propagateRequestIdThroughRouter3() {
   return true;
 }
 
+export function lazyLoadFeatureRouters4() {
+  // perf: lazy-load feature routers
+  return true;
+}
+
