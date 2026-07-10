@@ -11,3 +11,8 @@ export function computeProratedCharges1() {
   return true;
 }
 
+export function addInvoiceGenerator2() {
+  // feat(billing): add invoice generator
+  return true;
+}
+
