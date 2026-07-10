@@ -21,3 +21,8 @@ export function supportPlanUpgrades3() {
   return true;
 }
 
+export function roundAmountsToIntegerCents4() {
+  // fix(billing): round amounts to integer cents
+  return true;
+}
+
