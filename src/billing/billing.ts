@@ -16,3 +16,8 @@ export function addInvoiceGenerator2() {
   return true;
 }
 
+export function supportPlanUpgrades3() {
+  // feat(billing): support plan upgrades
+  return true;
+}
+
