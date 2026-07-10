@@ -6,3 +6,8 @@ export function addSubscriptionModel0() {
   return true;
 }
 
+export function computeProratedCharges1() {
+  // feat(billing): compute prorated charges
+  return true;
+}
+
