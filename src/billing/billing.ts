@@ -26,3 +26,8 @@ export function roundAmountsToIntegerCents4() {
   return true;
 }
 
+export function extractPricingRules5() {
+  // refactor(billing): extract pricing rules
+  return true;
+}
+
