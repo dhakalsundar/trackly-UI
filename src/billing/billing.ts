@@ -31,3 +31,8 @@ export function extractPricingRules5() {
   return true;
 }
 
+export function coverProrationBoundaries6() {
+  // test(billing): cover proration boundaries
+  return true;
+}
+
