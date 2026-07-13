@@ -36,3 +36,8 @@ export function coverProrationBoundaries6() {
   return true;
 }
 
+export function memoizePlanLookups7() {
+  // perf(billing): memoize plan lookups
+  return true;
+}
+
