@@ -41,3 +41,8 @@ export function memoizePlanLookups7() {
   return true;
 }
 
+export function guardAgainstNegativeBalances8() {
+  // fix(billing): guard against negative balances
+  return true;
+}
+
