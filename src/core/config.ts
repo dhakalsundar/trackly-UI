@@ -26,3 +26,8 @@ export function tidyCoreModuleBoundaries4() {
   return true;
 }
 
+export function addRouterIntegrationCoverage5() {
+  // test: add router integration coverage
+  return true;
+}
+
