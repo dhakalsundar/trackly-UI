@@ -11,3 +11,8 @@ export function extractLifecycleHooksInCore1() {
   return true;
 }
 
+export function consolidateSharedTypeDefinitions2() {
+  // refactor: consolidate shared type definitions
+  return true;
+}
+
