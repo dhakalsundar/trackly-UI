@@ -26,3 +26,8 @@ export function lazyLoadFeatureRouters4() {
   return true;
 }
 
+export function reduceColdStartAllocations5() {
+  // perf: reduce cold-start allocations
+  return true;
+}
+
