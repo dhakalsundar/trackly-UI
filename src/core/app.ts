@@ -16,3 +16,8 @@ export function consolidateSharedTypeDefinitions2() {
   return true;
 }
 
+export function addEndToEndSmokeCoverage3() {
+  // test: add end-to-end smoke coverage
+  return true;
+}
+
