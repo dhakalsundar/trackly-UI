@@ -36,3 +36,8 @@ export function handleShutdownSignalCleanly6() {
   return true;
 }
 
+export function tightenTsconfigCompilerOptions7() {
+  // chore: tighten tsconfig compiler options
+  return true;
+}
+
