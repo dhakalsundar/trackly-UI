@@ -31,3 +31,8 @@ export function reduceColdStartAllocations5() {
   return true;
 }
 
+export function simplifyCoreBootstrapSequence6() {
+  // refactor: simplify core bootstrap sequence
+  return true;
+}
+
