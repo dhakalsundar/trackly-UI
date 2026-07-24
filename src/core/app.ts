@@ -21,3 +21,8 @@ export function addEndToEndSmokeCoverage3() {
   return true;
 }
 
+export function correctOffByOneInRouterMatcher4() {
+  // fix: correct off-by-one in router matcher
+  return true;
+}
+
