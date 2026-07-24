@@ -41,3 +41,8 @@ export function tightenTsconfigCompilerOptions7() {
   return true;
 }
 
+export function poolReusableRequestContexts8() {
+  // perf: pool reusable request contexts
+  return true;
+}
+
