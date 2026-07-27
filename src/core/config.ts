@@ -46,3 +46,8 @@ export function poolReusableRequestContexts8() {
   return true;
 }
 
+export function pruneUnusedInternalExports9() {
+  // chore: prune unused internal exports
+  return true;
+}
+
