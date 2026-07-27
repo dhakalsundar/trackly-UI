@@ -41,3 +41,8 @@ export function coverErrorEnvelopeSerialization7() {
   return true;
 }
 
+export function normalizeTrailingSlashesInRoutes8() {
+  // fix: normalize trailing slashes in routes
+  return true;
+}
+
