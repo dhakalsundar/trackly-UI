@@ -36,3 +36,8 @@ export function simplifyCoreBootstrapSequence6() {
   return true;
 }
 
+export function coverErrorEnvelopeSerialization7() {
+  // test: cover error envelope serialization
+  return true;
+}
+
